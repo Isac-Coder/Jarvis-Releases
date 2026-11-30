@@ -357,6 +357,7 @@ timeline
 | **0.8.12** | La búsqueda de versiones consulta el repo público `Isac-Coder/Jarvis-Releases` (solo APK), ya que el repo de código es privado; el workflow publica en ambos. |
 | **0.8.13** | Avisos dinámicos estilo Orion Store y UI más cómoda: vibración al interactuar, ajustes animados, Enter para enviar, controles de 56 dp y copia de mensajes pulsando prolongadamente. |
 | **0.8.14** | «Copiar comandos» copia solo los comandos de la guía (uno por línea) y cada paso permite copiar el suyo individualmente. |
+| **0.8.15** | Corrección de compilación del build anterior. |
 
 ---
 
