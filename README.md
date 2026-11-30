@@ -361,6 +361,7 @@ timeline
 | **0.8.16** | El motor elegido se conserva tras detectar/actualizar; «Descargar todos los agentes» instala solo lo que falta. |
 | **0.8.17** | Notificación con el estado y porcentaje de las descargas de modelos mientras Termux instala los agentes. |
 | **0.8.18** | Interfaz estilo Orion Store: cabecera hero holográfica, categorías navegables, tarjetas segmentadas y paleta indigo/lima. |
+| **0.8.19** | La notificación de descargas muestra el modelo exacto que se está bajando y su porcentaje real. |
 
 ---
 
