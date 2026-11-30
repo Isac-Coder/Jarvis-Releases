@@ -359,6 +359,7 @@ timeline
 | **0.8.14** | «Copiar comandos» copia solo los comandos de la guía (uno por línea) y cada paso permite copiar el suyo individualmente. |
 | **0.8.15** | Corrección de compilación del build anterior. |
 | **0.8.16** | El motor elegido se conserva tras detectar/actualizar; «Descargar todos los agentes» instala solo lo que falta. |
+| **0.8.17** | Notificación con el estado y porcentaje de las descargas de modelos mientras Termux instala los agentes. |
 
 ---
 
