@@ -365,6 +365,7 @@ timeline
 | **0.8.20** | Si un motor no conecta, Jarvis arranca su servidor en Termux y reintenta; instala `node` y `curl` al iniciar solo si faltan o están rotos. |
 | **0.8.21** | Ollama/Nemotron muestran «instalado en Termux, servidor caído» en vez de «no instalado», y el motor elegido nunca se sobrescribe al detectar. |
 | **0.8.22** | Interfaz cálida estilo Claude (marfil y terracota), mensajes copiables y reenviables, voz al responder desactivable y ajustes —incluidos los modelos escritos a mano— que se conservan al reabrir la app. |
+| **0.8.23** | Botón «Instalar versión» cuando el APK ya se descargó: no vuelve a descargarlo y sigue disponible tras cerrar la app. |
 
 ---
 
