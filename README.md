@@ -362,6 +362,7 @@ timeline
 | **0.8.17** | Notificación con el estado y porcentaje de las descargas de modelos mientras Termux instala los agentes. |
 | **0.8.18** | Interfaz estilo Orion Store: cabecera hero holográfica, categorías navegables, tarjetas segmentadas y paleta indigo/lima. |
 | **0.8.19** | La notificación de descargas muestra el modelo exacto que se está bajando y su porcentaje real. |
+| **0.8.20** | Si un motor no conecta, Jarvis arranca su servidor en Termux y reintenta; instala `node` y `curl` al iniciar solo si faltan o están rotos. |
 
 ---
 
