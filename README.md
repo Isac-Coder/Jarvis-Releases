@@ -355,6 +355,7 @@ timeline
 | **0.8.10** | Corrección del test unitario `conditionalIsComplex`; ambos workflows de GitHub Actions en verde. |
 | **0.8.11** | Botón «Descargar todos los agentes» en Ajustes: instala en Termux Ollama con su modelo, Nemotron, OpenCode y Codex con una sola orden; progreso en `~/jarvis_agents_setup.log`. |
 | **0.8.12** | La búsqueda de versiones consulta el repo público `Isac-Coder/Jarvis-Releases` (solo APK), ya que el repo de código es privado; el workflow publica en ambos. |
+| **0.8.13** | Avisos dinámicos estilo Orion Store y UI más cómoda: vibración al interactuar, ajustes animados, Enter para enviar, controles de 56 dp y copia de mensajes pulsando prolongadamente. |
 
 ---
 
