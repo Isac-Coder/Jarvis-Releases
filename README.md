@@ -363,6 +363,7 @@ timeline
 | **0.8.18** | Interfaz estilo Orion Store: cabecera hero holográfica, categorías navegables, tarjetas segmentadas y paleta indigo/lima. |
 | **0.8.19** | La notificación de descargas muestra el modelo exacto que se está bajando y su porcentaje real. |
 | **0.8.20** | Si un motor no conecta, Jarvis arranca su servidor en Termux y reintenta; instala `node` y `curl` al iniciar solo si faltan o están rotos. |
+| **0.8.21** | Ollama/Nemotron muestran «instalado en Termux, servidor caído» en vez de «no instalado», y el motor elegido nunca se sobrescribe al detectar. |
 
 ---
 
