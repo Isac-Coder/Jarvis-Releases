@@ -21,6 +21,7 @@ Jarvis es un asistente de voz y texto que corre en tu teléfono. Escucha de form
 - [Arquitectura](#arquitectura)
 - [Stack técnico](#stack-técnico)
 - [Compilar desde el código](#compilar-desde-el-código)
+- [Interfaz web + build multiplataforma con CMake](#compilar-desde-el-código)
 - [Pruebas y verificación](#pruebas-y-verificación)
 - [CI/CD y releases](#cicd-y-releases)
 - [Evolución del proyecto](#evolución-del-proyecto)
@@ -247,6 +248,28 @@ Las versiones oficiales **se compilan en GitHub Actions**, no en local. Para des
 El APK de release se genera en `app/build/outputs/apk/release/app-release.apk` y el workflow lo copia como `Jarvis.apk` antes de publicarlo.
 
 > **Convención de versión:** para cambios pequeños se incrementa solo el último dígito (`0.7.5` → `0.7.6`) y `versionCode` sube de uno en uno.
+
+### Interfaz web + build multiplataforma con CMake (v0.9.0)
+
+La interfaz principal es **web** (**HTML + Tailwind CSS + JavaScript vanilla**, sin frameworks) en `webui/`, renderizada en Android con un `WebView` + puente `JarvisBridge` al `AssistantViewModel`; la UI Compose clásica sigue disponible. Detalles: [docs/WEB_UI.md](docs/WEB_UI.md).
+
+```bash
+# Cualquier sistema (Linux / Windows / macOS) con CMake ≥ 3.16 + compilador C++17:
+cmake -B build -S .
+cmake --build build
+cmake --install build --prefix dist
+# servidor web standalone:
+./dist/bin/jarvis-ui-server --port 8777 --root dist/share/jarvis/webui
+
+# Solo la webui con Node:
+cd webui && npm install && npm run build && npm run serve
+
+# Android orquestado por CMake (JDK 17 + Android SDK):
+cmake -B build -S . -DJARVIS_BUILD_ANDROID=ON -DJARVIS_ANDROID_TASK=assembleRelease
+cmake --build build --target jarvis-android
+```
+
+Build Android directo sin CMake: `./gradlew assembleDebug` (Linux/macOS) o `gradlew.bat assembleDebug` (Windows). Detalles: [docs/BUILD_CMAKE.md](docs/BUILD_CMAKE.md).
 
 ---
 
