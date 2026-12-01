@@ -160,13 +160,13 @@ Si quieres ver todas las acciones que el modelo puede devolver, están en `Promp
 ```text
 com.jarvis.assistant/
 ├── JarvisApp.kt                 Application + AppContainer (DI manual)
-├── MainActivity.kt              permisos + arranque del servicio
-├── overlay/JarvisOverlayActivity.kt   UI flotante sobre otras apps
+├── ui/web/WebUiActivity.kt      interfaz principal (webui HTML+Tailwind+JS en WebView); permisos + arranque
+├── ui/web/JarvisBridge.kt       @JavascriptInterface → AssistantViewModel
+├── ui/web/WebUiJson.kt          UiState → JSON sin dependencias
+├── overlay/JarvisOverlayActivity.kt   UI flotante sobre otras apps (Compose)
 ├── ui/
-│   ├── screens/JarvisScreen.kt        chat + panel de ajustes
 │   ├── screens/AssistantViewModel.kt  estado y orquestación
-│   ├── components/Components.kt       tarjetas neón reutilizables
-│   └── theme/Theme.kt, Effects.kt     paleta, rejilla, halos
+│   └── theme/Theme.kt                 paleta (JarvisTheme/JarvisPalette; overlay Compose)
 ├── voice/
 │   ├── WakeWordService.kt             escucha continua en primer plano
 │   ├── SpeechRecognition.kt           reconocedor on-device + fallback
@@ -407,6 +407,10 @@ timeline
 - [ ] Pantalla para ver/editar notas, memoria y recordatorios
 
 ---
+
+## Referencia de diseño visual
+
+Ideas de **Envato Elements — kits UX/UI `chat+app` + Figma + landscape** (`https://elements.envato.com/es/graphic-templates/ux-and-ui-kits/chat+app/compatible-with-figma/orientation-landscape`); no se copian assets. Detalles: [docs/DESIGN_REFERENCES.md](docs/DESIGN_REFERENCES.md).
 
 ## Privacidad y seguridad
 
